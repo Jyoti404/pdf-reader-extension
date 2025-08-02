@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "PDF Text Reader",
+  "version": "1.0",
+  "description": "Reads PDF text aloud using TTS",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon.png"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["pdf.js", "pdf.worker.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

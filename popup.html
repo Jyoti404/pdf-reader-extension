@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PDF Reader</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Read PDF Text</h2>
+  <input type="file" id="fileInput" accept=".pdf" />
+<button id="readBtn">Read Aloud</button>
+<button id="pauseBtn">Pause</button>
+<button id="resumeBtn">Resume</button>
+<button id="stopBtn">Stop</button>
+<br><br>
+<input type="number" id="pageInput" min="1" placeholder="Go to page..." />
+<button id="jumpBtn">Jump</button>
+<br><br>
+<div id="displayText" style="white-space: pre-wrap; max-height: 300px; overflow-y: auto;"></div>
+<label for="speedSelect">Speed:</label>
+<select id="speedSelect">
+  <option value="0.75">0.75x</option>
+  <option value="1" selected>1x (Normal)</option>
+  <option value="1.5">1.5x</option>
+  <option value="2">2x</option>
+</select>
+
+
+  <script src="pdf.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
